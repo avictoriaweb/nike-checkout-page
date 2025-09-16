@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: HelveticaNeue;
+    src: url("./assets/fonts/HelveticaNeueCyr-Medium.woff") format("woff");
+}
+@font-face {
+    font-family: HelveticaNeue;
+    src: url("./assets/fonts/HelveticaNeueCyr-Bold.woff") format("woff");
+    font-weight: bold;
+}
+
+@theme{
+    --search-input-color: #f7f7f7;
+    --select-color-border: #c1c1c1;
+    --favourite-button-text: #111111;
+    --font-display: "HelveticaNeue", sans-serif;
+}
+@layer components {
+    .size-option {
+        @apply block text-center  py-3 border border-(--select-color-border) rounded-sm
+        text-xs leading-none
+        cursor-pointer peer-disabled:cursor-not-allowed
+        peer-disabled:text-(--select-color-border)
+        peer-disabled:bg-neutral-100
+        peer-disabled:hover:border-(--select-color-border) hover:border-black
+        peer-checked:border-black transition;
+    }
+}
+
+@layer utilities {
+
+    .gray-custom-scrollbar {
+        scrollbar-width: thin;
+        scrollbar-color: #737373 transparent;
+    }
+
+    .gray-custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .gray-custom-scrollbar::-webkit-scrollbar-thumb {
+        border-radius: 4px;
+        background-color: #737373;
+    }
+
+    .gray-custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .sidebar-closed {
+        @apply hidden;
+    }
+}

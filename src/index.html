@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nike checkout page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="font-display">
+
+<div class="flex flex-col h-screen bg-white">
+    <div id="mobile-menu" class="hidden fixed z-50 w-full h-screen flex-row justify-between items-center">
+        <div class="bg-[#b3b3b3] opacity-50 h-screen flex-1">
+
+        </div>
+        <div class="w-49 bg-white h-screen p-4 flex flex-col">
+            <div class="w-full flex justify-end mb-4">
+                <div id="close-toggle" class="cursor-pointer">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.2548 2.75489C12.5282 2.48153 12.9717 2.48153 13.2451 2.75489C13.5184 3.02826 13.5184 3.47176 13.2451 3.74513L8.9902 8.00001L13.2451 12.2549L13.3349 12.3652C13.514 12.6369 13.4841 13.006 13.2451 13.2451C13.006 13.4842 12.6368 13.5141 12.3652 13.335L12.2548 13.2451L7.99995 8.99021L3.74506 13.2451C3.4717 13.5185 3.0282 13.5185 2.75483 13.2451C2.48146 12.9718 2.48146 12.5282 2.75483 12.2549L7.00971 8.00001L2.75483 3.74513L2.66499 3.63478C2.48589 3.36311 2.51575 2.99397 2.75483 2.75489C2.99391 2.51582 3.36305 2.48595 3.63471 2.66505L3.74506 2.75489L7.99995 7.00978L12.2548 2.75489Z"
+                              fill="black"/>
+                    </svg>
+                </div>
+            </div>
+            <nav class="">
+                <ul class="flex flex-col gap-6 text-xs">
+                    <li class="hover:underline">
+                        <a href="#">Men</a>
+                    </li>
+                    <li class="hover:underline">
+                        <a href="#">Women</a>
+                    </li>
+                    <li class="hover:underline">
+                        <a href="#">Kids</a>
+                    </li>
+                    <li class="hover:underline">
+                        <a href="#">Jordan</a>
+                    </li>
+                    <li class="hover:underline">
+                        <a href="#">Sale</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <header class="w-full border-b border-neutral-300">
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-3 items-center xl:w-7xl py-4 px-4 lg:px-6 xl:px-0 m-auto">
+            <div class="justify-self-start">
+                <svg width="60" height="22" viewBox="0 0 60 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M59.6215 0.564999L16.0032 19.1393C12.3858 20.6698 9.34802 21.435 6.89 21.435C4.10733 21.435 2.0899 20.4611 0.837699 18.5132C0.0492763 17.261 -0.182612 15.6726 0.142032 13.7479C0.466676 11.8232 1.32467 9.77099 2.716 7.59123C3.87544 5.82888 5.77693 3.50999 8.42047 0.634565C7.49291 2.11865 6.84362 3.64912 6.4726 5.22597C5.77693 8.19414 6.40303 10.3739 8.3509 11.7652C9.27845 12.4145 10.5538 12.7392 12.1771 12.7392C13.4756 12.7392 14.9365 12.5305 16.5598 12.1131L59.6215 0.564999Z"
+                          fill="black"/>
+                </svg>
+            </div>
+            <nav class="col-span-2 lg:col-span-1 justify-self-start lg:justify-self-center hidden sm:block">
+                <ul class="flex flex-row space-x-6 text-xs">
+                    <li class="hover:underline">
+                        <a href="#">Men</a>
+                    </li>
+                    <li class="hover:underline">
+                        <a href="#">Women</a>
+                    </li>
+                    <li class="hover:underline">
+                        <a href="#">Kids</a>
+                    </li>
+                    <li class="hover:underline">
+                        <a href="#">Jordan</a>
+                    </li>
+                    <li class="hover:underline">
+                        <a href="#">Sale</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="justify-self-end flex flex-row items-center gap-4">
+                <div class="relative w-3xs flex justify-end">
+                    <div class="flex flex-row items-center space-x-2  w-[136px] md:focus-within:w-[200px] lg:focus-within:w-3xs px-3 py-1 rounded-4xl bg-(--search-input-color) transition-all duration-300">
+                        <div>
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8.25 14.25C11.5637 14.25 14.25 11.5637 14.25 8.25C14.25 4.93629 11.5637 2.25 8.25 2.25C4.93629 2.25 2.25 4.93629 2.25 8.25C2.25 11.5637 4.93629 14.25 8.25 14.25Z"
+                                      stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M15.75 15.75L12.4875 12.4875" stroke="black" stroke-width="1.5"
+                                      stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+
+                        <input id="search" type="text"
+                               class="w-full text-xs placeholder:text-neutral-300 focus:outline-none"
+                               placeholder="Search">
+
+                    </div>
+                </div>
+                <div>
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15.63 3.4575C15.2469 3.07425 14.7921 2.77023 14.2915 2.56281C13.7909 2.35539 13.2543 2.24863 12.7125 2.24863C12.1706 2.24863 11.634 2.35539 11.1335 2.56281C10.6329 2.77023 10.178 3.07425 9.79497 3.4575L8.99997 4.2525L8.20497 3.4575C7.4312 2.68373 6.38174 2.24903 5.28747 2.24903C4.19319 2.24903 3.14374 2.68373 2.36997 3.4575C1.5962 4.23127 1.1615 5.28072 1.1615 6.375C1.1615 7.46927 1.5962 8.51873 2.36997 9.2925L3.16497 10.0875L8.99997 15.9225L14.835 10.0875L15.63 9.2925C16.0132 8.90943 16.3172 8.45461 16.5247 7.95402C16.7321 7.45342 16.8388 6.91687 16.8388 6.375C16.8388 5.83313 16.7321 5.29658 16.5247 4.79598C16.3172 4.29539 16.0132 3.84057 15.63 3.4575V3.4575Z"
+                              stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.5 1.5L2.25 4.5V15C2.25 15.3978 2.40804 15.7794 2.68934 16.0607C2.97064 16.342 3.35218 16.5 3.75 16.5H14.25C14.6478 16.5 15.0294 16.342 15.3107 16.0607C15.592 15.7794 15.75 15.3978 15.75 15V4.5L13.5 1.5H4.5Z"
+                              stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2.25 4.5H15.75" stroke="black" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                        <path d="M12 7.5C12 8.29565 11.6839 9.05871 11.1213 9.62132C10.5587 10.1839 9.79565 10.5 9 10.5C8.20435 10.5 7.44129 10.1839 6.87868 9.62132C6.31607 9.05871 6 8.29565 6 7.5"
+                              stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="sm:hidden cursor-pointer" id="mobile-toggle">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.3337 12.6686L8.199 12.6823C7.8962 12.7445 7.6687 13.0125 7.6687 13.3337C7.6689 13.6547 7.8962 13.9229 8.199 13.985L8.3337 13.9987H16.6667C17.0339 13.9987 17.3316 13.7008 17.3318 13.3337C17.3318 12.9664 17.034 12.6686 16.6667 12.6686H8.3337ZM3.3337 6.00163L3.199 6.0153C2.8962 6.07747 2.6687 6.34546 2.6687 6.66667C2.6687 6.98788 2.8962 7.25586 3.199 7.31803L3.3337 7.33171H16.6667C17.034 7.33171 17.3318 7.03394 17.3318 6.66667C17.3318 6.2994 17.034 6.00163 16.6667 6.00163H3.3337Z"
+                              fill="black"/>
+                    </svg>
+
+                </div>
+            </div>
+        </div>
+
+    </header>
+    <main class="flex-1 xl:w-7xl px-4 md:px-4 lg:px-6 xl:px-0 m-auto ">
+        <article class="grid grid-cols-1 md:grid-cols-[max-content_327px] lg:grid-cols-[minmax(0,1fr)_327px] xl:grid-cols-[max-content_384px] md:grid-rows-[min-content_1fr] md:[grid-auto-rows:min-content] md:gap-y-0 items-start justify-start gap-3 md:gap-3 lg:gap-6 mt-10">
+            <div id="col-2" class="md:order-2 md:col-2 md:row-1 ">
+                <h1 class="font-bold text-base">Nike Air Force 1 ‘07</h1>
+                <h2 class="text-xs text-neutral-500">Women’s Shoe</h2>
+                <p class="mt-3 text-xs">
+                    <data value="115">$115</data>
+                </p>
+            </div>
+            <div id="col-1"
+                 class="md:order-1 md:row-span-2 md:col-1 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2 gap-3 self-start max-w-[804px]">
+                <div class="relative inline-block">
+                    <img src="./assets/images/image1.png" alt="Photo 1" class="w-full h-auto block object-cover">
+                    <div class="after:content-['Highly_Rated']
+    after:absolute
+    after:top-4
+    after:left-4
+    after:flex
+    after:flex-row
+    after:items-center
+    after:gap-1
+    after:bg-white
+    after:text-black
+    after:pr-3
+    after:pl-[30px]
+    after:py-[7px]
+    after:text-xs
+    after:leading-none
+    after:rounded-[52px]
+after:bg-[url('data:image/svg+xml,%3Csvg%20width=\'14\'%20height=\'14\'%20viewBox=\'0%200%2014%2014\'%20fill=\'none\'%20xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath%20d=\'M2.6775%2014L3.815%208.82368L0%205.34211L5.04%204.88158L7%200L8.96%204.88158L14%205.34211L10.185%208.82368L11.3225%2014L7%2011.2553L2.6775%2014Z\'%20fill=\'black\'/%3E%3C/svg%3E')]
+    after:[background-repeat:no-repeat]
+    after:[background-position:10px_center]
+    after:[background-size:14px]
+  "></div>
+                </div>
+                <div>
+                    <img src="./assets/images/image2.png" alt="Photo 2" class="w-full h-auto block object-cover">
+                </div>
+                <div>
+                    <img src="./assets/images/image3.png" alt="Photo 3" class="w-full h-auto block object-cover">
+                </div>
+                <div>
+                    <img src="./assets/images/image4.png" alt="Photo 4" class="w-full h-auto block object-cover">
+                </div>
+            </div>
+
+
+                <div id="col-3" class=" md:order-3 md:col-2 md:row-2 md:w-[327px] xl:w-sm">
+                    <fieldset class="">
+                        <div class="flex flex-row gap-2">
+                            <label class="relative">
+                                <input type="radio" name="color" value="white" class="sr-only peer" checked>
+                                <img class="border rounded-sm border-transparent cursor-pointer hover:border-black peer-checked:border-black"
+                                     src="./assets/images/color-selector-white.png" alt="White color">
+                            </label>
+                            <label class="relative">
+                                <input type="radio" name="color" value="black" class="sr-only peer">
+                                <img class="border rounded-sm border-transparent cursor-pointer hover:border-black peer-checked:border-black"
+                                     src="./assets/images/color-selector-black.png" alt="Black color">
+                            </label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="mt-6">
+                        <legend class="flex justify-between items-center w-full mb-2">
+                            <span class="font-bold text-xs">Select Size</span>
+                            <a href="#" class="text-neutral-500 hover:underline text-xs">Size Guide</a>
+                        </legend>
+
+                        <div class="grid grid-cols-3 gap-2">
+                            <label class="relative">
+                                <input type="radio" name="size" value="33" class="sr-only peer">
+                                <span class="size-option">
+                                EU 33
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="33.5" class="sr-only peer" disabled>
+                                <span class="size-option">
+                                EU 33.5
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="34" class="sr-only peer" disabled>
+                                <span class="size-option">
+                                EU 34
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="34.5" class="sr-only peer" disabled>
+                                <span class="size-option">
+                                EU 34.5
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="35" class="sr-only peer">
+                                <span class="size-option">
+                                EU 35
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="35.5" class="sr-only peer">
+                                <span class="size-option">
+                                EU 35.5
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="36" class="sr-only peer">
+                                <span class="size-option">
+                                EU 36
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="36.5" class="sr-only peer" disabled>
+                                <span class="size-option">
+                                EU 36.5
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="37" class="sr-only peer">
+                                <span class="size-option">
+                                EU 37
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="37.5" class="sr-only peer" disabled>
+                                <span class="size-option">
+                                EU 37.5
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="38" class="sr-only peer">
+                                <span class="size-option">
+                                EU 38
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="38.5" class="sr-only peer" disabled>
+                                <span class="size-option">
+                                EU 38.5
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="39" class="sr-only peer">
+                                <span class="size-option">
+                                EU 39
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="39.5" class="sr-only peer" disabled>
+                                <span class="size-option">
+                                EU 39.5
+                            </span>
+                            </label>
+
+                            <label class="relative ">
+                                <input type="radio" name="size" value="40" class="sr-only peer">
+                                <span class="size-option">
+                                EU 40
+                            </span>
+                            </label>
+                        </div>
+                    </fieldset>
+                    <button class="mt-6 w-full min-h-[48px] bg-black text-white py-4 rounded-[52px] text-xs leading-none cursor-pointer">
+                        Add to Bag
+                    </button>
+                    <button id="favoriteButton"
+                            class="flex items-center justify-center mt-2 w-full min-h-[48px] bg-white text-(--favourite-button-text) py-3 rounded-[52px] text-xs leading-none border border-neutral-300 cursor-pointer">
+                        <span class="mr-1">Favorite</span>
+                        <svg id="heartOutline" width="19" height="18" viewBox="0 0 19 18" fill="none"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_3_375)">
+                                <path d="M16.13 3.45753C15.7469 3.07428 15.2921 2.77026 14.7915 2.56284C14.2909 2.35542 13.7543 2.24866 13.2125 2.24866C12.6706 2.24866 12.134 2.35542 11.6335 2.56284C11.1329 2.77026 10.678 3.07428 10.295 3.45753L9.49997 4.25253L8.70497 3.45753C7.9312 2.68376 6.88174 2.24906 5.78747 2.24906C4.69319 2.24906 3.64374 2.68376 2.86997 3.45753C2.0962 4.2313 1.6615 5.28075 1.6615 6.37503C1.6615 7.4693 2.0962 8.51876 2.86997 9.29253L3.66497 10.0875L9.49997 15.9225L15.335 10.0875L16.13 9.29253C16.5132 8.90946 16.8172 8.45464 17.0247 7.95404C17.2321 7.45345 17.3388 6.91689 17.3388 6.37503C17.3388 5.83316 17.2321 5.2966 17.0247 4.79601C16.8172 4.29542 16.5132 3.84059 16.13 3.45753V3.45753Z"
+                                      stroke="#111111" stroke-width="1.5" stroke-linecap="round"
+                                      stroke-linejoin="round"/>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_3_375">
+                                    <rect width="18" height="18" fill="white" transform="translate(0.5)"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                        <svg id="heartSolid" class="hidden" width="19" height="18" viewBox="0 0 19 18" fill="none"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_27_10)">
+                                <path d="M16.13 3.45753C15.7469 3.07428 15.2921 2.77026 14.7915 2.56284C14.2909 2.35542 13.7543 2.24866 13.2125 2.24866C12.6706 2.24866 12.134 2.35542 11.6335 2.56284C11.1329 2.77026 10.678 3.07428 10.295 3.45753L9.49997 4.25253L8.70497 3.45753C7.9312 2.68376 6.88174 2.24906 5.78747 2.24906C4.69319 2.24906 3.64374 2.68376 2.86997 3.45753C2.0962 4.2313 1.6615 5.28075 1.6615 6.37503C1.6615 7.4693 2.0962 8.51876 2.86997 9.29253L3.66497 10.0875L9.49997 15.9225L15.335 10.0875L16.13 9.29253C16.5132 8.90946 16.8172 8.45464 17.0247 7.95404C17.2321 7.45345 17.3388 6.91689 17.3388 6.37503C17.3388 5.83316 17.2321 5.2966 17.0247 4.79601C16.8172 4.29542 16.5132 3.84059 16.13 3.45753Z"
+                                      fill="black" stroke="#111111" stroke-width="1.5" stroke-linecap="round"
+                                      stroke-linejoin="round"/>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_27_10">
+                                    <rect width="18" height="18" fill="white" transform="translate(0.5)"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+
+                    </button>
+                    <div class="mt-6 text-xs ">
+                        <div class="mb-2 font-bold ">Shipping</div>
+                        <div class="mb-7">You'll see our shipping options at checkout.</div>
+                        <div>The radiance lives on in the Nike Air Force 1 ’07, the b-ball icon that puts a fresh spin
+                            on
+                            what you know best: crisp leather, bold colors and the perfect amount of flash to make you
+                            shine. A subtle platform gives you just the right amount of height.
+                        </div>
+                        <ul class="mt-4 mb-7 list-inside list-disc">
+                            <li>Shown: White/White/White/White</li>
+                            <li>Style: DD8959-100</li>
+                        </ul>
+
+                        <a href="#" class="font-bold underline ">View Product Details</a>
+                    </div>
+                </div>
+
+        </article>
+    </main>
+    <footer class="mt-12 py-4 text-center text-xs text-neutral-500">© 2025 Nike, Inc. All Rights Reserved</footer>
+</div>
+
+
+</body>
+</html>
